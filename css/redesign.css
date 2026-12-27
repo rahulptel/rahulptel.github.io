@@ -89,12 +89,17 @@ a:hover {
 .intro {
   display: grid;
   grid-template-columns: 1fr 220px;
-  gap: 48px;
+  grid-template-areas:
+    "title aside"
+    "bio aside";
+  column-gap: 48px;
+  row-gap: 0;
   align-items: start;
   margin-bottom: 68px;
 }
 
 .intro-title {
+  grid-area: title;
   font-family: var(--font-serif);
   font-size: clamp(2.45rem, 4.4vw, 3.05rem);
   font-weight: 500;
@@ -102,6 +107,10 @@ a:hover {
   line-height: 1.1;
   color: var(--ink);
   margin-bottom: 22px;
+}
+
+.intro-bio {
+  grid-area: bio;
 }
 
 .pins-showcase {
@@ -186,6 +195,7 @@ a:hover {
 
 /* Interactive Playful 3D Portrait */
 .intro-aside {
+  grid-area: aside;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -449,8 +459,13 @@ a:hover {
   color: var(--ink-muted);
 }
 
+.scholar-icon {
+  display: block;
+}
+
 .footer-links {
   display: flex;
+  align-items: center;
   gap: 16px;
   font-size: 1rem;
 }
@@ -559,18 +574,26 @@ a:hover {
 
   .intro {
     grid-template-columns: 1fr;
-    gap: 28px;
+    grid-template-areas:
+      "title"
+      "aside"
+      "bio";
+    gap: 24px;
     margin-bottom: 52px;
   }
 
+  .intro-title {
+    margin-bottom: 0;
+    text-align: center;
+  }
+
   .intro-aside {
-    order: -1;
-    align-items: flex-start;
-    text-align: left;
+    align-items: center;
+    text-align: center;
   }
 
   .social-links {
-    justify-content: flex-start;
+    justify-content: center;
   }
 
   .pub-item {
