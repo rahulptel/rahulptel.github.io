@@ -1,367 +1,603 @@
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<title>Rahul Patel</title>
-		<script>
-			try {
-				if (localStorage.getItem("theme") === "dark") {
-					document.documentElement.setAttribute("data-theme", "dark");
-				}
-			} catch (error) {}
-		</script>
-		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-gH2yIJqKdNHPEq0n4Mqa/HGKIhSkIHeL5AyhkYV8i59U5AR6csBvApHHNl/vI1Bx" crossorigin="anonymous">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rahul Patel</title>
+    <meta
+      name="description"
+      content="Rahul Patel — Applied Scientist at Amazon and PhD in Mechanical & Industrial Engineering from the University of Toronto."
+    />
 
-		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+    <!-- Editorial Typography: Newsreader + Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
 
-		<style type="text/css">
-			body {
-				background-color: #f4f5f6;
-				color: #212529;
-				transition: background-color 0.2s ease, color 0.2s ease;
-			}
-			.theme-toggle {
-				background: transparent;
-				border: 1px solid #adb5bd;
-				border-radius: 50%;
-				color: #343a40;
-				height: 2.5rem;
-				width: 2.5rem;
-			}
-			.theme-toggle:hover {
-				background-color: #f1f3f5;
-			}
-			.about a {
-				text-decoration: none;
-			}
-			.circle {
-				background-color: #fff;
-				border-radius: 14px;
-				box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
-				box-sizing: border-box;
-				display: block;
-				margin: 0 auto;
-				padding: 8px;
-				transition: filter 0.2s ease, box-shadow 0.2s ease;
-			}
-			html[data-theme="dark"] {
-				color-scheme: dark;
-			}
-			html[data-theme="dark"] body {
-				background-color: #181a1b;
-				color: #e2e6ea;
-			}
-			html[data-theme="dark"] a {
-				color: #8ab4f8;
-			}
-			html[data-theme="dark"] a:hover {
-				color: #b3d0ff;
-			}
-			html[data-theme="dark"] hr {
-				border-color: #5c636a;
-				opacity: 1;
-			}
-			html[data-theme="dark"] .highlight {
-				color: #ff8066;
-			}
-			html[data-theme="dark"] .text-muted {
-				color: #adb5bd !important;
-			}
-			html[data-theme="dark"] .theme-toggle {
-				border-color: #6c757d;
-				color: #f8f9fa;
-			}
-			html[data-theme="dark"] .theme-toggle:hover {
-				background-color: #2b3035;
-			}
-			html[data-theme="dark"] .circle {
-				box-shadow: 0 0 12px rgba(255, 255, 255, 0.24),
-					0 8px 20px rgba(0, 0, 0, 0.62);
-				filter: brightness(0.88) contrast(0.96)
-					drop-shadow(0 0 5px rgba(173, 181, 189, 0.32));
-			}
-			.highlight {
-				color: #c31;
-			}
-			.title {
-				/*font-size: 1.4em;*/
-				font-weight: bold;
-				text-decoration: inherit;
-			}
-			.award {
-				color: #d4a017;
-				font-weight: bold;
-			}
-			.award-icon {
-				font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
-			}
-		</style>
-	</head>
+    <!-- Minimal Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <link rel="stylesheet" href="css/redesign.css" />
+  </head>
+
   <body>
-  	<div class="container" style="max-width: 800px">  		
-		<div class="row align-items-center py-2">
-			<div class="col">
-				<h1 class="mb-0">Rahul Patel</h1>
-			</div>
-			<div class="col-auto">
-				<button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
-					<i class="bi bi-moon-fill" aria-hidden="true"></i>
-				</button>
-			</div>
-		</div>
+    <div class="page" id="top">
 
-		<!-- Intro -->
-		<div class="row about">
-			<div class="col-lg-9 col-md-9 col-sm-12 col-xs-12">
-				<p>	    		
-	    		Hi! I am Rahul, a Ph.D. candidate in the Department of Mechanical and Industrial Engineering at the University of Toronto. I work with <a href="https://ekhalil.com/" target="_blank">Elias Khalil</a> on using machine learning to accelerate algorithms for discrete optimization, with a focus on multiobjective and stochastic problems.    		
-            	</p>
+      <!-- Intro / About -->
+      <section class="intro" aria-label="About">
+        <div class="intro-main">
+          <h1 class="intro-title">Rahul Patel</h1>
 
-            	<p>
-				I completed my M.A.Sc. in Industrial Engineering at Polytechnique Montréal, where I was affiliated with Mila and supervised by <a href="https://cerc-datascience.polymtl.ca/person/dr-andrea-lodi/" target="_blank">Andrea Lodi</a> and <a href="https://yoshuabengio.org/" target="_blank">Yoshua Bengio</a>.
-				Previously, I worked as a Machine Learning Engineer at <a href="https://shipmnts.com/">Shipments</a> (2017–18), focusing on <a href="https://goalex.webflow.io/" target="_blank">document understanding</a>, and as a Teaching Assistant at Ahmedabad University (2016–17).
-                <!-- As a lifelong learner, I love to study state-of-the-art techniques aimed at mitigating problems of humanity.    -->
+          <div class="intro-bio">
+            <p>
+              I am an Applied Scientist at Amazon. I build algorithms that
+              combine machine learning and optimization for solving large-scale
+              decision problems, especially with competing objectives and
+              uncertainty.
+            </p>
+            <p>
+              I completed my PhD at the University of Toronto with
+              <a href="https://ekhalil.com/" target="_blank" rel="noopener">Prof. Elias Khalil</a>,
+              and my master&rsquo;s at Polytechnique Montr&eacute;al and Mila
+              with
+              <a
+                href="https://cerc-datascience.polymtl.ca/person/dr-andrea-lodi/"
+                target="_blank"
+                rel="noopener"
+                >Prof. Andrea Lodi</a
+              >
+              and
+              <a href="https://yoshuabengio.org/" target="_blank" rel="noopener"
+                >Prof. Yoshua Bengio</a
+              >. Before grad school, I worked as a Machine Learning Engineer at
+              <a href="https://shipmnts.com/" target="_blank" rel="noopener">shipmnts</a>
+              on
+              <a href="https://goalex.webflow.io/" target="_blank" rel="noopener"
+                >document understanding</a
+              >
+              and as a Teaching Assistant at Ahmedabad University.
+            </p>
+            <p class="intro-note">
+              I prefer to think of people as <em>N</em> dimensional vectors,
+              where each dimension is the factor by which they are driven. And
+              life is all about finding those vectors whose projection is
+              maximum on yours.
+            </p>
+          </div>
+        </div>
 
-                <!-- I prefer to think of people as <em>N</em> dimensional vectors, where each dimension is the factor by which they are driven. 
-            	And life is all about finding those vectors whose projection is maximum on yours. -->
-            	</p>
-			</div>
+        <aside class="intro-aside">
+          <div class="portrait-tilt" id="portrait-tilt" data-tilt>
+            <div class="portrait-tilt-inner">
+              <img src="images/portrait.jpg" alt="Rahul Patel" />
+              <div class="tilt-glare" aria-hidden="true"></div>
+            </div>
+          </div>
 
-			<div class="col-lg-3 col-md-3 col-sm-12 col-xs-12">
-				<div class="row justify-content-center">
-					<img src="images/portrait.jpg" style="max-height: 200px; max-width: 200px; height:auto; width:auto;">	
-				</div>
-				<div class="row text-center">
-					<p>rm dot patel at mail dot utoronto dot ca</p>
-					<p>						
-            			<a href="https://github.com/rahulptel" target="_blank"><i class="bi bi-github"></i></a> / 
-            			<a href="https://www.linkedin.com/in/rahul-patel-b29b0197/" target="_blank"><i class="bi bi-linkedin"></i></a> / 
-            			<a href="https://twitter.com/Rpatel_15" target="_blank"><i class="bi bi-twitter"></i></a>
-            		</p>
-				</div>	    	                                  
-	  		</div>
-	  	</div>
+          <div class="social-links">
+            <a
+              href="https://github.com/rahulptel"
+              target="_blank"
+              rel="noopener"
+              aria-label="GitHub"
+              title="GitHub"
+            >
+              <i class="bi bi-github"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/rahul-patel-b29b0197/"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+              title="LinkedIn"
+            >
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a
+              href="https://twitter.com/Rpatel_15"
+              target="_blank"
+              rel="noopener"
+              aria-label="Twitter"
+              title="Twitter"
+            >
+              <i class="bi bi-twitter-x"></i>
+            </a>
+          </div>
+        </aside>
+      </section>
 
-		
-		<!-- Working Papers -->
-	  	<div class="row">
-	  		<h2>Working Papers</h2>	
-		  	<hr>  		
-	  	</div>
+      <!-- Publications -->
+      <section class="section" id="publications">
+        <div class="section-head">
+          <h2 class="section-title">Publications</h2>
+        </div>
 
-	  	<br>
+        <div class="pub-list">
+          <!-- 1 -->
+          <article class="pub-item">
+            <div
+              class="pub-thumb"
+              data-caption="Parallel Multiobjective Decision Diagrams"
+            >
+              <img
+                src="images/2026/ParallelDD.png"
+                alt="Parallel Multiobjective Decision Diagrams"
+                loading="lazy"
+              />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                Parallel Multiobjective Decision Diagrams
+              </h3>
+              <p class="pub-authors">
+                <strong>Rahul Patel</strong>, Elias B. Khalil
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue">AAAI, 2027</span>
+                <span class="pub-tag pub-tag--accent">Oral</span>
+              </div>
+            </div>
+          </article>
 
-		<div class="row">
-			<div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 text-center">
-				<img class="circle" src="images/2026/ParallelDD.png" style="max-height: 150px; max-width: 250px">
-			</div>
+          <!-- 2 -->
+          <article class="pub-item">
+            <div
+              class="pub-thumb"
+              data-caption="Bayesian Preference Optimization for Multiobjective Discrete Optimization"
+            >
+              <img
+                src="images/2026/BPO_anchor.png"
+                alt="Bayesian Preference Optimization for Multiobjective Discrete Optimization"
+                loading="lazy"
+              />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a
+                  href="https://www.lion20.org/papers/66.pdf"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Bayesian Preference Optimization for Multiobjective Discrete Optimization
+                </a>
+              </h3>
+              <p class="pub-authors">
+                <strong>Rahul Patel</strong>, Elias B. Khalil
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue">LION, 2026</span>
+                <span class="pub-tag pub-tag--accent">Best Paper Award</span>
+                <span class="pub-sep" aria-hidden="true">&middot;</span>
+                <a
+                  class="pub-extra-link"
+                  href="https://github.com/rahulptel/BPO"
+                  target="_blank"
+                  rel="noopener"
+                  >Code</a
+                >
+              </div>
+            </div>
+          </article>
 
-			<div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
-				<div class="row">
-					<div class="highlight title">Parallel Multiobjective Decision Diagrams</div>
-				</div>
-				<div class="row">
-					<span><b>Rahul Patel</b>, Elias B. Khalil</span>
-				</div>
-				<div class="row">
-					<span><i>Under review</i></span>
-				</div>				
-			</div>  			  			
-	  	</div>
-	  	<br><br>
+          <!-- 3 -->
+          <article class="pub-item">
+            <div
+              class="pub-thumb"
+              data-caption="Heuristic Multiobjective Discrete Optimization Using Restricted Decision Diagrams"
+            >
+              <img
+                src="images/2026/HMORDD_block.png"
+                alt="Heuristic Multiobjective Discrete Optimization Using Restricted Decision Diagrams"
+                loading="lazy"
+              />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a
+                  href="https://arxiv.org/abs/2403.02482"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Heuristic Multiobjective Discrete Optimization Using Restricted Decision Diagrams
+                </a>
+              </h3>
+              <p class="pub-authors">
+                <strong>Rahul Patel</strong>, Elias B. Khalil, David Bergman
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue">CPAIOR, 2026</span>
+                <span class="pub-sep" aria-hidden="true">&middot;</span>
+                <a
+                  class="pub-extra-link"
+                  href="https://github.com/rahulptel/HMORDD"
+                  target="_blank"
+                  rel="noopener"
+                  >Code</a
+                >
+              </div>
+            </div>
+          </article>
 
-		<!-- Conference Papers -->
-	  	<div class="row">
-	  		<h2>Conference Papers</h2>
-		  	<hr>
-	  	</div>
+          <!-- 4 -->
+          <article class="pub-item">
+            <div
+              class="pub-thumb"
+              data-caption="LEO: Learning Efficient Orderings for Multiobjective Binary Decision Diagrams"
+            >
+              <img
+                src="images/2023/leo.png"
+                alt="LEO: Learning Efficient Orderings for Multiobjective Binary Decision Diagrams"
+                loading="lazy"
+              />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a
+                  href="https://arxiv.org/abs/2307.03171"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  LEO: Learning Efficient Orderings for Multiobjective Binary Decision Diagrams
+                </a>
+              </h3>
+              <p class="pub-authors">
+                <strong>Rahul Patel</strong>, Elias B. Khalil
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue">CPAIOR, 2024</span>
+              </div>
+            </div>
+          </article>
 
-	  	<br>
+          <!-- 5 -->
+          <article class="pub-item">
+            <div
+              class="pub-thumb"
+              data-caption="Neur2SP: Neural Two-Stage Stochastic Programming"
+            >
+              <img
+                src="images/2022/neur2sp1.png"
+                alt="Neur2SP: Neural Two-Stage Stochastic Programming"
+                loading="lazy"
+              />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a
+                  href="https://proceedings.neurips.cc/paper_files/paper/2022/hash/9793671e4be9858a69a32545204d59d1-Abstract-Conference.html"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Neur2SP: Neural Two-Stage Stochastic Programming
+                </a>
+              </h3>
+              <p class="pub-authors">
+                Justin Dumouchelle*, <strong>Rahul Patel*</strong>, Elias B. Khalil, Merve Bodur
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue">NeurIPS, 2022</span>
+                <span class="pub-tag">Poster</span>
+                <span class="pub-sep" aria-hidden="true">&middot;</span>
+                <a
+                  class="pub-extra-link"
+                  href="https://khalil-research.github.io/Neur2SP/"
+                  target="_blank"
+                  rel="noopener"
+                  >Web</a
+                >
+              </div>
+            </div>
+          </article>
 
-  		<div class="row">
-			<div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 text-center">
-				<img class="circle" src="images/2026/BPO_anchor.png" style="max-height: 250px; max-width: 250px">
-			</div>
+          <!-- 6 -->
+          <article class="pub-item">
+            <div
+              class="pub-thumb"
+              data-caption="A Learning-Based Algorithm to Quickly Compute Good Primal Solutions for Stochastic Integer Programs"
+            >
+              <img
+                src="images/2020/2sip_heur.png"
+                alt="A Learning-Based Algorithm to Quickly Compute Good Primal Solutions for Stochastic Integer Programs"
+                loading="lazy"
+              />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a
+                  href="https://link.springer.com/chapter/10.1007/978-3-030-58942-4_7"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  A Learning-Based Algorithm to Quickly Compute Good Primal Solutions for Stochastic Integer Programs
+                </a>
+              </h3>
+              <p class="pub-authors">
+                Yoshua Bengio, Emma Frejinger, Andrea Lodi, <strong>Rahul Patel</strong>, Sriram Sankaranarayanan
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue">CPAIOR, 2020</span>
+              </div>
+            </div>
+          </article>
 
-			<div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
-				<div class="row">
-					<a href="https://www.lion20.org/papers/66.pdf" class="highlight title" target="_blank">Bayesian Preference Optimization for Multiobjective Discrete Optimization</a>
-				</div>
-				<div class="row">
-					<span><b>Rahul Patel</b>, Elias B. Khalil</span>
-				</div>
-				<div class="row">
-					<span><i>LION, 2026</i> | <span class="award"><span class="award-icon" role="img" aria-label="Trophy">🏆</span> Best Paper Award</span></span>
-				</div>
-				<div class="row">
-					<span><a href="https://github.com/rahulptel/BPO" target="_blank">Code</a></span>
-				</div>				
-			</div>  			  			
-	  	</div>
-	  	<br><br>
+          <!-- 7 -->
+          <article class="pub-item">
+            <div
+              class="pub-thumb"
+              data-caption="Correlated Discrete Data Generation Using Adversarial Training"
+            >
+              <img
+                src="images/2018/corr_gan.png"
+                alt="Correlated Discrete Data Generation Using Adversarial Training"
+                loading="lazy"
+              />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a
+                  href="https://arxiv.org/abs/1804.00925"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Correlated Discrete Data Generation Using Adversarial Training
+                </a>
+              </h3>
+              <p class="pub-authors">
+                Shreyas Patel, Ashutosh Kakadiya, Maitrey Mehta, Raj Derasari, <strong>Rahul Patel</strong>, Ratnik Gandhi
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue">DSHCM, Workshop at ECML-PKDD, 2018</span>
+              </div>
+            </div>
+          </article>
 
-  		<div class="row">
-			<div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 text-center">
-				<img class="circle" src="images/2026/HMORDD_block.png" style="max-height: 250px; max-width: 250px">
-			</div>
+          <!-- 8 -->
+          <article class="pub-item">
+            <div
+              class="pub-thumb"
+              data-caption="CheckIt – A Low-Cost Mobile OMR System"
+            >
+              <img
+                src="images/2015/checkit.png"
+                alt="CheckIt – A Low-Cost Mobile OMR System"
+                loading="lazy"
+              />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a
+                  href="https://ieeexplore.ieee.org/abstract/document/7372983"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  CheckIt &ndash; A Low-Cost Mobile OMR System
+                </a>
+              </h3>
+              <p class="pub-authors">
+                <strong>Rahul Patel*</strong>, Shashwat Sanghavi*, Dhruv Gupta, Mehul Raval
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue">TENCON, 2015</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
 
-			<div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
-				<div class="row">
-					<a href="https://arxiv.org/abs/2403.02482" class="highlight title" target="_blank">Heuristic Multiobjective Discrete Optimization Using Restricted Decision Diagrams</a>
-				</div>
-				<div class="row">
-					<span><b>Rahul Patel</b>, Elias B. Khalil, David Bergman</span>
-				</div>
-				<div class="row">
-					<span><i>CPAIOR, 2026</i></span>
-				</div>	
-				<div class="row">
-					<span><a href="https://github.com/rahulptel/HMORDD" target="_blank">Code</a></span>
-				</div>			  			
-			</div>  			  			
-	  	</div>
-	  	<br><br>
+      <!-- Research Pins Showcase -->
+      <div class="pins-showcase" aria-label="Research pins">
+        <div class="research-pins">
+          <!-- Pin 1: Neural Network (3-layer FC: 2 - 3 - 1) -->
+          <div
+            class="pin"
+            data-tilt
+            title="Neural Networks"
+            aria-label="Neural Networks: 3-layer fully connected 2-3-1 network"
+          >
+            <div class="pin-face"></div>
+            <svg class="pin-art" viewBox="0 0 36 36" width="54" height="54" aria-hidden="true">
+              <defs>
+                <filter id="emboss-2" x="-20%" y="-20%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="1.2" stdDeviation="0.9" flood-color="#000000" flood-opacity="0.75" />
+                </filter>
+              </defs>
+              <g filter="url(#emboss-2)">
+                <!-- Fully connected weights (2->3 and 3->1) -->
+                <g stroke="#858279" stroke-width="1.05" stroke-linecap="round">
+                  <line x1="8" y1="12" x2="18" y2="8" />
+                  <line x1="8" y1="12" x2="18" y2="18" />
+                  <line x1="8" y1="12" x2="18" y2="28" />
+                  <line x1="8" y1="24" x2="18" y2="8" />
+                  <line x1="8" y1="24" x2="18" y2="18" />
+                  <line x1="8" y1="24" x2="18" y2="28" />
+                  <line x1="18" y1="8" x2="28" y2="18" />
+                  <line x1="18" y1="18" x2="28" y2="18" />
+                  <line x1="18" y1="28" x2="28" y2="18" />
+                </g>
+                <!-- Input (2) & Hidden (3) nodes -->
+                <g fill="#e4e3dc">
+                  <circle cx="8" cy="12" r="2.45" />
+                  <circle cx="8" cy="24" r="2.45" />
+                  <circle cx="18" cy="8" r="2.45" />
+                  <circle cx="18" cy="18" r="2.45" />
+                  <circle cx="18" cy="28" r="2.45" />
+                </g>
+                <!-- Output (1) node -->
+                <circle cx="28" cy="18" r="2.65" fill="#e06d58" />
+              </g>
+            </svg>
+          </div>
 
-	  	<div class="row">
-			<div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 text-center">
-				<img class="circle" src="images/2023/leo.png" style="max-height: 250px; max-width: 250px">
-			</div>
+          <!-- Pin 2: Discrete Optimization (Integer points inside a polyhedron) -->
+          <div
+            class="pin"
+            data-tilt
+            title="Discrete Optimization"
+            aria-label="Discrete Optimization: integer points inside a polyhedron"
+          >
+            <div class="pin-face"></div>
+            <svg class="pin-art" viewBox="0 0 36 36" width="54" height="54" aria-hidden="true">
+              <defs>
+                <filter id="emboss-1" x="-20%" y="-20%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="1.2" stdDeviation="0.9" flood-color="#000000" flood-opacity="0.75" />
+                </filter>
+              </defs>
+              <g filter="url(#emboss-1)">
+                <!-- x and y axes -->
+                <g stroke="#78756d" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                  <line x1="3.5" y1="32.5" x2="3.5" y2="3.8" />
+                  <polyline points="2.2,5.6 3.5,3.4 4.8,5.6" />
+                  <line x1="3.5" y1="32.5" x2="32.2" y2="32.5" />
+                  <polyline points="30.4,31.2 32.6,32.5 30.4,33.8" />
+                </g>
+                <!-- Polyhedron -->
+                <polygon
+                  points="17,5 29,17 23,30.2 10,25 8,13"
+                  fill="rgba(224, 109, 88, 0.2)"
+                  stroke="#b8b5ac"
+                  stroke-width="1.2"
+                  stroke-linejoin="round"
+                />
+                <!-- Outside integer lattice points (grayed out) -->
+                <g fill="#595750">
+                  <circle cx="7" cy="7" r="1.45" />
+                  <circle cx="14" cy="7" r="1.45" />
+                  <circle cx="21" cy="7" r="1.45" />
+                  <circle cx="28" cy="7" r="1.45" />
+                  <circle cx="7" cy="14" r="1.45" />
+                  <circle cx="28" cy="14" r="1.45" />
+                  <circle cx="7" cy="21" r="1.45" />
+                  <circle cx="28" cy="21" r="1.45" />
+                  <circle cx="7" cy="28" r="1.45" />
+                  <circle cx="14" cy="28" r="1.45" />
+                  <circle cx="28" cy="28" r="1.45" />
+                </g>
+                <!-- Inside integer lattice points (red) -->
+                <g fill="#e55347">
+                  <circle cx="14" cy="14" r="1.95" />
+                  <circle cx="21" cy="14" r="1.95" />
+                  <circle cx="14" cy="21" r="1.95" />
+                  <circle cx="21" cy="21" r="1.95" />
+                  <circle cx="21" cy="28" r="1.95" />
+                </g>
+              </g>
+            </svg>
+          </div>
 
-			<div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
-				<div class="row">
-					<a href="https://arxiv.org/abs/2307.03171" class="highlight title" target="_blank">LEO: Learning Efficient Orderings for Multiobjective Binary Decision Diagrams</a>
-				</div>
-				<div class="row">
-					<span><b>Rahul Patel</b>, Elias B. Khalil</span>
-				</div>
-				<div class="row">
-					<span><i>CPAIOR, 2024</i></span>
-				</div>				  			
-			</div>  			  			
-	  	</div>
+          <!-- Pin 3: Decision Diagram (4-layer DAG: 1 - 2 - 3 - 1) -->
+          <div
+            class="pin"
+            data-tilt
+            title="Decision Diagrams"
+            aria-label="Decision Diagrams: 4-layer 1-2-3-1 directed acyclic graph"
+          >
+            <div class="pin-face"></div>
+            <svg class="pin-art" viewBox="0 0 36 36" width="54" height="54" aria-hidden="true">
+              <defs>
+                <filter id="emboss-dd" x="-20%" y="-20%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="1.2" stdDeviation="0.9" flood-color="#000000" flood-opacity="0.75" />
+                </filter>
+              </defs>
+              <g filter="url(#emboss-dd)">
+                <!-- Solid 1-arcs -->
+                <g stroke="#b8b5ac" stroke-width="1.1" stroke-linecap="round">
+                  <line x1="18" y1="6" x2="11" y2="14" />
+                  <line x1="11" y1="14" x2="7" y2="22" />
+                  <line x1="25" y1="14" x2="18" y2="22" />
+                  <line x1="7" y1="22" x2="18" y2="30" />
+                  <line x1="18" y1="22" x2="18" y2="30" />
+                </g>
+                <!-- Dashed 0-arcs -->
+                <g stroke="#78756d" stroke-width="1.05" stroke-linecap="round" stroke-dasharray="2 1.8">
+                  <line x1="18" y1="6" x2="25" y2="14" />
+                  <line x1="11" y1="14" x2="18" y2="22" />
+                  <line x1="25" y1="14" x2="29" y2="22" />
+                  <line x1="29" y1="22" x2="18" y2="30" />
+                </g>
+                <!-- Layer 2 (2 nodes) & Layer 3 (3 nodes) -->
+                <g fill="#e4e3dc">
+                  <circle cx="11" cy="14" r="2.25" />
+                  <circle cx="25" cy="14" r="2.25" />
+                  <circle cx="7" cy="22" r="2.25" />
+                  <circle cx="18" cy="22" r="2.25" />
+                  <circle cx="29" cy="22" r="2.25" />
+                </g>
+                <!-- Root (1) & Terminal (1) -->
+                <g fill="#e06d58">
+                  <circle cx="18" cy="6" r="2.45" />
+                  <circle cx="18" cy="30" r="2.45" />
+                </g>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
 
-	  	<br><br>
+      <!-- Footer -->
+      <footer class="footer">
+        <span>&copy; Rahul Patel &middot; Last updated December 2026</span>
+        <div class="footer-links">
+          <a
+            href="https://github.com/rahulptel"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub"
+            title="GitHub"
+            ><i class="bi bi-github"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/rahul-patel-b29b0197/"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn"
+            title="LinkedIn"
+            ><i class="bi bi-linkedin"></i
+          ></a>
+          <a
+            href="https://twitter.com/Rpatel_15"
+            target="_blank"
+            rel="noopener"
+            aria-label="Twitter"
+            title="Twitter"
+            ><i class="bi bi-twitter-x"></i
+          ></a>
+        </div>
+      </footer>
+    </div>
 
-  	 	<div class="row">
-			<div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 text-center">
-				<img class="circle" src="images/2022/neur2sp1.png" style="max-height: 250px; max-width: 250px">
-			</div>
+    <!-- Figure Lightbox -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="lightbox-caption"
+    >
+      <div class="lightbox-dialog">
+        <div class="lightbox-top">
+          <span class="lightbox-caption" id="lightbox-caption"></span>
+          <button
+            class="lightbox-close"
+            id="lightbox-close"
+            type="button"
+            aria-label="Close"
+          >
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+        <div class="lightbox-stage">
+          <img id="lightbox-img" src="" alt="" />
+        </div>
+      </div>
+    </div>
 
-			<div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
-				<div class="row">
-					<a href="https://proceedings.neurips.cc/paper_files/paper/2022/hash/9793671e4be9858a69a32545204d59d1-Abstract-Conference.html" target="_blank" class="highlight title">Neur2SP: Neural Two-Stage Stochastic Programming</a>
-				</div>
-				<div class="row">
-					<span>Justin Dumouchelle*, <b>Rahul Patel*</b>, Elias B. Khalil, Merve Bodur</span>
-				</div>
-				<div class="row">
-					<span><i>NeurIPS, 2022</i></span>
-				</div>				  			
-				<div class="row">
-					<span><a href="https://khalil-research.github.io/Neur2SP/" target="_blank">Web</a></span>
-				</div>				  			
-			</div>  			  			
-	  	</div>
-
-	  	<br><br>
-
-
-  	 	<div class="row">
-			<div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 text-center">
-				<img class="circle" src="images/2020/2sip_heur.png" style="max-height: 250px; max-width: 250px">
-			</div>
-
-			<div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
-				<div class="row">
-					<a href="https://link.springer.com/chapter/10.1007/978-3-030-58942-4_7" class="highlight title" target="_blank">A Learning-Based Algorithm to Quickly Compute Good Primal Solutions for Stochastic Integer Programs</a>
-				</div>
-				<div class="row">
-					<span>Yoshua Bengio, Emma Frejinger, Andrea Lodi, <b>Rahul Patel</b>, Sriram Sankaranarayanan</span>
-				</div>
-				<div class="row">
-					<span><i>CPAIOR, 2020</i></span>
-				</div>				  			
-			</div>  			  			
-	  	</div>
-
-	  	<br><br>
-
-
-		<div class="row">
-			<div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 text-center">
-				<img class="circle" src="images/2018/corr_gan.png" style="max-height: 250px; max-width: 250px">
-			</div>
-
-			<div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
-				<div class="row">
-					<a href="https://arxiv.org/abs/1804.00925" class="highlight title" target="_blank">Correlated Discrete Data Generation Using Adversarial Training</a>
-				</div>
-				<div class="row">
-					<span>Shreyas Patel, Ashutosh Kakadiya, Maitrey Mehta, Raj Derasari, <b>Rahul Patel</b>, Ratnik Gandhi</span>
-				</div>
-				<div class="row">
-					<span><i>DSHCM, Workshop at ECML-PKDD, 2018</i></span>
-				</div>				  			
-			</div>  			  			
-	  	</div>
-
-	  	<br><br>
-
-
-		<div class="row">
-			<div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 text-center">
-				<img class="circle" src="images/2015/checkit.png" style="max-height: 250px; max-width: 250px">
-			</div>
-
-			<div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
-				<div class="row">
-					<a href="https://ieeexplore.ieee.org/abstract/document/7372983" class="highlight title" target="_blank">CheckIt - A Low Cost Mobile OMR System</a>
-				</div>
-				<div class="row">
-					<span><b>Rahul Patel*</b>, Shashwat Sanghavi*, Dhruv Gupta, Mehul Raval</span>
-				</div>
-				<div class="row">
-					<span><i>TENCON, 2015</i></span>
-				</div>				  			
-			</div>  			  			
-	  	</div>
-	  	<br>
-
-		<footer class="text-center text-muted small py-4">
-			© 2026 Rahul Patel. Last updated: August 2026.
-		</footer>
-  	</div>	  	
-
-	<script>
-		(function () {
-			const toggle = document.getElementById("theme-toggle");
-			const icon = toggle.querySelector("i");
-			function updateToggle() {
-				const isDark = document.documentElement.getAttribute("data-theme") === "dark";
-				icon.className = isDark ? "bi bi-sun-fill" : "bi bi-moon-fill";
-				toggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
-				toggle.setAttribute("title", isDark ? "Switch to light mode" : "Switch to dark mode");
-				toggle.setAttribute("aria-pressed", String(isDark));
-			}
-
-			toggle.addEventListener("click", function () {
-				const isDark = document.documentElement.getAttribute("data-theme") === "dark";
-				if (isDark) {
-					document.documentElement.removeAttribute("data-theme");
-				} else {
-					document.documentElement.setAttribute("data-theme", "dark");
-				}
-
-				try {
-					localStorage.setItem("theme", isDark ? "light" : "dark");
-				} catch (error) {}
-				updateToggle();
-			});
-
-			updateToggle();
-		})();
-	</script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa" crossorigin="anonymous"></script>
+    <script src="js/main.js?v=2"></script>
   </body>
 </html>
